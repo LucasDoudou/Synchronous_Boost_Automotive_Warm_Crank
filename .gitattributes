@@ -1,0 +1,10 @@
+* text=auto
+*.SchDoc binary
+*.PcbDoc binary
+*.PrjPcb text eol=crlf
+*.plecs -text
+*.pdf binary
+*.jpg binary
+*.png binary
+hardware/fabrication/* -text
+measurements/*.csv -text
