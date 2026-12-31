@@ -6,7 +6,9 @@ This two-layer, 24 W prototype stabilizes a 12 V automotive supply during input 
 
 [Schematics and PCB layout](hardware/schematic-and-layout.pdf) · [Parts list](hardware/bom.csv)
 
-![Assembled converter on the lab bench with the inductor and test leads connected](hardware/converter.jpg)
+| 3D PCB layout | Assembled converter |
+| :---: | :---: |
+| [<img src="hardware/pcb-3d.png" width="420" alt="45-degree view of the PCB from the report cover">](hardware/pcb-3d.png) | [<img src="hardware/converter.jpg" width="420" alt="Converter prototype on the lab bench">](hardware/converter.jpg) |
 
 ## Bench results
 
